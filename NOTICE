@@ -1,0 +1,39 @@
+Third-party notices
+===================
+
+This project's staged-command technique and soft-persistence layout are based
+on the publicly documented work below.
+
+1. kortin99/miwifi-ssh-unlock
+   https://github.com/kortin99/miwifi-ssh-unlock
+   MIT License, Copyright (c) 2026 kortin99
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+2. leafnsand/xiaomi-rp01-root
+   https://github.com/leafnsand/xiaomi-rp01-root
+   Injection-point analysis and the uppercase-safe payload design.
+
+3. 恩山论坛 thread 8499691 (wmcn)
+   https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=8499691
+   RN02 / 1.0.64 field notes, staging method, persistence caveats.
+
+4. Soraray/BE6500-SSH-Tutorial
+   https://github.com/Soraray/BE6500-SSH-Tutorial
+   BE6500 filesystem/persistence notes.
