@@ -270,6 +270,20 @@ stage 服务（token/IP 校验、回连日志），以及一个端到端 mock：
 本工具是独立实现，协议细节与 stage/固化思路参考了上述公开资料；
 kortin99 的 MIT 许可声明见 [NOTICE](NOTICE)。
 
+
+## 科学上网配置
+登录路由器ssh执行，详细参考[视频教程](https://youtu.be/iZNAhoIsJJ4)后半段视频内容，安装后根据提示配置即可
+
+Clash安装源：
+```bash
+export url='https://fastly.jsdelivr.net/gh/juewuy/ShellCrash@master' && sh -c "$(curl -kfsSl $url/install.sh)" && source /etc/profile &> /dev/null
+```
+备用安装源：
+```bash
+export url='https://gh.jwsc.eu.org/master' && sh -c "$(curl -kfsSl $url/install.sh)" && source /etc/profile &> /dev/null
+```
+Clash管理地址： http://192.168.31.1:9999/ui/ (如果打不开请按Ctrl+F5 刷新)
+
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
